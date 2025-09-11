@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sliding Login & Register with Alerts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Notification -->
+  <div class="alert" id="alertBox"></div>
+
+  <div class="container" id="container">
+    <!-- Login Form -->
+    <div class="panel form-box login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="input-box">
+          <input type="text" id="loginUser" placeholder="Username" required>
+        </div>
+        <div class="input-box">
+          <input type="password" id="loginPass" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <div class="switch-text">
+          Don't have an account? <a id="showRegister">Sign Up</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- Register Form -->
+    <div class="panel form-box register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <div class="input-box">
+          <input type="text" id="regUser" placeholder="Username" required>
+        </div>
+        <div class="input-box">
+          <input type="email" id="regEmail" placeholder="Email" required>
+        </div>
+        <div class="input-box">
+          <input type="password" id="regPass" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn">Register</button>
+        <div class="switch-text">
+          Already have an account? <a id="showLogin">Login</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- Image Box -->
+    <div class="panel image-box" id="imageBox">
+      <img src="https://cdn-icons-png.flaticon.com/512/295/295128.png" id="image" alt="login illustration">
+      <h3 id="caption">Welcome Back!</h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
